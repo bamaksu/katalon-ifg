@@ -26,5 +26,5 @@ def request = findTestObject('REST_API/POST_CreateUser')
 def response = WS.sendRequest(request)
 
 WS.verifyResponseStatusCode(response, 201)
-WS.verifyElementPropertyValue(response, 'name', 'John')
+WS.verifyElementPropertyValue(response, 'name', 'Bambang')
 WS.verifyElementPropertyValue(response, 'job', 'QA Engineer')
